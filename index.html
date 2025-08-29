@@ -1,0 +1,244 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS: Cascading Style Sheets</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <nav id="navbar">
+        <header>CSS Documentation</header>
+        <ul>
+            <li><a href="#introduction">Introduction</a></li>
+            <li><a href="#Basic_selectors">Basic selectors</a></li>
+            <li><a href="#The_box_model">The box model</a></li>
+            <li><a href="#Backgrounds_and_borders">Backgrounds and borders</a></li>
+            <li><a href="#Overflowing_content">Overflowing content</a></li>
+            <li><a href="#form_elements">form elements</a></li>
+        </ul>
+    </nav>
+    <main id="main-doc">
+        <section class="main-section" id="introduction">
+            <header>Introduction</header>
+            <p>CSS (Cascading Style Sheets) allows you to create great-looking web pages, but how does it work under the
+                hood? This article explains what CSS is, what the basic syntax looks like, and how your browser applies
+                CSS to HTML to style it.</p>
+            <h2>What is CSS for?</h2>
+            <div class="aboutCss">
+                Using CSS, you can control exactly how HTML elements look in the browser, presenting your documents to
+                your users with whatever design and layout you like.
+                <ul>
+                    <li>A document is usually a text file structured using a markup language, most commonly HTML (these
+                        are termed HTML documents). You may also come across documents written in other markup languages
+                        such as SVG or XML. An HTML document contains a web page's content and specifies its structure.
+                    </li>
+                    <li>Presenting a document to a user means converting it into a form usable by your audience.
+                        Browsers like Firefox, Chrome, Safari, and Edge are designed to present documents visually, for
+                        example, on a computer screen, projector, mobile device, or printer. In a web context, this is
+                        generally referred to as rendering; we provided a simplified description of the process by which
+                        a web page is rendered in How browsers load websites.</li>
+                    <li>Text styling, including changing the color and size of headings and links.</li>
+                    <li>Creating layouts, such as grid layouts or multiple-column layouts.</li>
+                    <li>Special effects such as animation.</li>
+                </ul>
+            </div>
+        </section>
+        <section class="main-section" id="Basic_selectors">
+            <header>Basic Selector</header>
+            <p>There are a wide variety of CSS selectors available, allowing for fine-grained precision when selecting
+                elements to style, and in the next few articles we'll look at the different types in depth. In this
+                article we'll recap some selector fundamentals, including the basic type, class, and ID selectors, and
+                selector lists. We'll also introduce the universal selector.</p>
+            <h2>What is a selector?</h2>
+            <p>A CSS selector is the first part of a CSS Rule. It is a pattern of elements and other terms that tell the
+                browser which HTML elements should be selected to have the CSS property values inside the rule applied
+                to them. The element or elements which are selected by the selector are referred to as the subject of
+                the selector.
+                <code>h1{
+                    color:blue;
+                    backround-color:yellow;
+                }
+                p{
+                    color:red;
+                }</code>
+                In earlier articles you may have met some different selectors, and learned that there are selectors that
+                target the document in different ways — for example by selecting an element such as h1, or a class such
+                as .special. Let's start off by recapping the main ones you've already seen.
+            </p>
+
+            <h2>Type selectors</h2>
+            <p>A type selector is sometimes referred to as a tag name selector or element selector because it selects an
+                HTML tag/element in your document. In the example below, we have used the span, em and strong selectors.
+            </p>
+            <p>Try editing the following example (click "Play" to open it in the MDN Playground) to add a CSS rule that
+                selects the element and changes its color to blue:</p>
+            <p>
+            <h4>Html</h4>
+            <code><h1>Type selectors</h1>
+<p>
+  Veggies es bonus vobis, proinde vos postulo essum magis
+  <span>kohlrabi welsh onion</span> daikon amaranth tatsoi tomatillo melon azuki
+  bean garlic.
+</p>
+
+<p>
+  Gumbo beet greens corn soko <strong>endive</strong> gumbo gourd. Parsley
+  shallot courgette tatsoi pea sprouts fava bean collard greens dandelion okra
+  wakame tomato. Dandelion cucumber earthnut pea peanut soko zucchini.
+</p>
+
+<p>
+  Turnip greens yarrow ricebean rutabaga <em>endive cauliflower</em> sea lettuce
+  kohlrabi amaranth water spinach avocado daikon napa cabbage asparagus winter
+  purslane kale. Celery potato scallion desert raisin horseradish spinach
+</p></code>
+            <h4>CSS</h4>
+            <code>body {
+  font-family: sans-serif;
+}
+
+span {
+  background-color: yellow;
+}
+
+strong {
+  color: rebeccapurple;
+}
+
+em {
+  color: rebeccapurple;
+}</code>
+            In earlier articles you may have met some different selectors, and learned that there are selectors that
+            target the document in different ways — for example by selecting an element such as h1, or a class such as
+            .special. Let's start off by recapping the main ones you've already seen.
+            </p>
+        </section>
+        <section class="main-section" id="The_box_model">
+            <header>Box And Model</header>
+            <p>
+                Everything in CSS has a box around it, and understanding these boxes is key to being able to create more complex layouts with CSS, or to align items with other items. In this lesson, we will take a look at the CSS Box model. You'll get an understanding of how it works and the terminology that relates to it.
+            </p>
+            
+        </section>
+        <section class="main-section" id="Backgrounds_and_borders">
+            <header>Backgrounds and Borders</header>
+        </section>
+        <section class="main-section" id="Overflowing_content">
+            <header>Overflowing Content</header>
+        </section>
+        <section class="main-section" id="form_elements">
+            <header>Form element</header>
+        </section>
+
+    </main>
+</body>
+
+</html> -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Documentation</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav id="navbar">
+    <header>CSS Documentation</header>
+    <a href="#Introduction" class="nav-link">Introduction</a>
+    <a href="#Selectors" class="nav-link">Selectors</a>
+    <a href="#Box_Model" class="nav-link">Box Model</a>
+    <a href="#Flexbox" class="nav-link">Flexbox</a>
+    <a href="#Grid" class="nav-link">Grid</a>
+  </nav>
+
+  <main id="main-doc">
+    
+    <section class="main-section" id="Introduction">
+      <header>Introduction</header>
+      <p>CSS (Cascading Style Sheets) is a stylesheet language used to describe the presentation of an HTML document.</p>
+      <p>It controls layout, colors, fonts, spacing, and more, making web pages visually appealing.</p>
+      <p>CSS can be inline, internal, or external using a .css file.</p>
+      <p>It separates content (HTML) from design (CSS).</p>
+      <code>h1 { color: blue; }</code>
+      <p>Developers use CSS with HTML and JavaScript to build responsive websites.</p>
+      <p>Modern CSS supports variables, grid, and animations.</p>
+      <ul>
+        <li>Inline CSS</li>
+        <li>Internal CSS</li>
+        <li>External CSS</li>
+      </ul>
+    </section>
+
+    <section class="main-section" id="Selectors">
+      <header>Selectors</header>
+      <p>Selectors in CSS target HTML elements to apply styles.</p>
+      <p>They can be simple (like element, class, ID) or advanced (like attribute, pseudo-class).</p>
+      <code>p { font-size: 16px; }</code>
+      <p>Classes allow multiple elements to share the same style.</p>
+      <code>.highlight { background: yellow; }</code>
+      <p>IDs are unique identifiers used for specific elements.</p>
+      <code>#title { text-align: center; }</code>
+      <ul>
+        <li>Element Selector</li>
+        <li>Class Selector</li>
+        <li>ID Selector</li>
+        <li>Attribute Selector</li>
+      </ul>
+    </section>
+
+    <section class="main-section" id="Box_Model">
+      <header>Box Model</header>
+      <p>The CSS box model describes how elements are structured on a page.</p>
+      <p>Each element has content, padding, border, and margin.</p>
+      <p>Margins create space outside an element’s border.</p>
+      <p>Padding adds space between content and border.</p>
+      <p>Borders wrap around padding and content.</p>
+      <code>div { margin: 10px; padding: 20px; border: 1px solid black; }</code>
+      <ul>
+        <li>Content</li>
+        <li>Padding</li>
+        <li>Border</li>
+        <li>Margin</li>
+      </ul>
+    </section>
+
+    <section class="main-section" id="Flexbox">
+      <header>Flexbox</header>
+      <p>Flexbox is a CSS layout model that makes aligning and distributing space easy.</p>
+      <p>It works with a parent container and child items.</p>
+      <p>It simplifies vertical and horizontal alignment.</p>
+      <code>.container { display: flex; justify-content: center; }</code>
+      <p>Flexbox allows for responsive design without complex calculations.</p>
+      <code>.container { align-items: flex-start; }</code>
+      <ul>
+        <li>display: flex</li>
+        <li>justify-content</li>
+        <li>align-items</li>
+        <li>flex-wrap</li>
+      </ul>
+    </section>
+
+    <section class="main-section" id="Grid">
+      <header>Grid</header>
+      <p>CSS Grid is a powerful layout system that uses rows and columns.</p>
+      <p>It allows precise control over positioning and alignment.</p>
+      <p>Grid works with a parent container and child grid items.</p>
+      <code>.grid { display: grid; grid-template-columns: 1fr 1fr; }</code>
+      <p>You can create complex layouts easily with Grid.</p>
+      <code>.grid { grid-gap: 20px; }</code>
+      <ul>
+        <li>grid-template-rows</li>
+        <li>grid-template-columns</li>
+        <li>grid-gap</li>
+        <li>grid-area</li>
+      </ul>
+    </section>
+
+  </main>
+</body>
+</html>
